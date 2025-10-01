@@ -79,7 +79,7 @@ tribute-to-alan-turing/
 ---
 
 ## 👩‍💻 Contributors  
-- **[Vivian Wothaya]** – Developer & Designer  
+- **Vivian Wothaya** – Developer & Designer  
 
 ---
 
